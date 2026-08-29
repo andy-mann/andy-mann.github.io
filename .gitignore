@@ -4,5 +4,6 @@ _site
 .jekyll-cache
 .jekyll-metadata
 vendor
+.bundle
 _drafts
 .DS_Store
