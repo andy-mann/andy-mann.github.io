@@ -1,0 +1,168 @@
+:root {
+  color-scheme: light;
+  --bg: #f7f4ee;
+  --ink: #1f1b16;
+  --muted: #5e584e;
+  --line: #ddd4c6;
+  --link: #1d4f7a;
+  --card: #fffdf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 18px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--link);
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.wrap {
+  width: min(42rem, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+header.site {
+  border-bottom: 1px solid var(--line);
+  background: var(--card);
+}
+
+header.site .wrap,
+footer.site .wrap {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 1rem 0;
+}
+
+.brand {
+  font-weight: 700;
+  color: inherit;
+  text-decoration: none;
+}
+
+nav a {
+  margin-left: 1rem;
+  text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+main {
+  padding: 2rem 0 3rem;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 2rem;
+}
+
+.lede,
+.meta,
+footer.site {
+  color: var(--muted);
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+}
+
+.post-list li {
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.post-list a {
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+.post-list time,
+.meta time {
+  display: block;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+article img,
+.about-photo {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.about-photo {
+  width: min(20rem, 100%);
+  margin: 0 0 1.25rem;
+}
+
+article p,
+article ul,
+article h3 {
+  margin: 0 0 1rem;
+}
+
+article h3 {
+  margin-top: 1.6rem;
+  font-size: 1.15rem;
+}
+
+.note {
+  font-style: italic;
+}
+
+footer.site {
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+
+footer.site .wrap {
+  flex-wrap: wrap;
+}
+
+footer.site a {
+  margin-right: 0.85rem;
+}
+
+@media (max-width: 36rem) {
+  html {
+    font-size: 17px;
+  }
+
+  header.site .wrap,
+  footer.site .wrap {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav a {
+    margin-left: 0;
+    margin-right: 1rem;
+  }
+}

@@ -1,8 +1,1 @@
-_includes/google-analytics.html
-_site
-.sass-cache
-.jekyll-cache
-.jekyll-metadata
-vendor
-_drafts
 .DS_Store
